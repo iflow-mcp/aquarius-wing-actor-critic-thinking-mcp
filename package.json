@@ -1,5 +1,5 @@
 {
-  "name": "mcp-server-actor-critic-thinking",
+  "name": "@iflow-mcp/aquarius-wing_actor-critic-thinking",
   "version": "1.0.0",
   "description": "MCP server for actor-critic dual perspective thinking and analysis",
   "license": "MIT",
